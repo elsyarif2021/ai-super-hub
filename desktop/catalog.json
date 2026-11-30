@@ -1,0 +1,257 @@
+[
+  {
+    "name": "Buat Prompt",
+    "url": "https://chatgpt.com/g/g-693a3822944c81918104b11993227a6c-promkil-asisten-ai?utm_source=chatgpt.com",
+    "category": "Unggulan"
+  },
+  {
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Google Gemini",
+    "url": "https://gemini.google.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Claude",
+    "url": "https://claude.ai",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "DeepSeek",
+    "url": "https://chat.deepseek.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Perplexity AI",
+    "url": "https://perplexity.ai",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Microsoft Copilot",
+    "url": "https://copilot.microsoft.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Grok",
+    "url": "https://grok.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Qwen",
+    "url": "https://chat.qwen.ai",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Kimi",
+    "url": "https://www.kimi.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Poe",
+    "url": "https://poe.com",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Meta AI",
+    "url": "https://meta.ai",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Mistral Le Chat",
+    "url": "https://chat.mistral.ai",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Character.ai",
+    "url": "https://character.ai",
+    "category": "Chatbot & Riset"
+  },
+  {
+    "name": "Canva Magic Studio",
+    "url": "https://canva.com",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Midjourney",
+    "url": "https://midjourney.com",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Adobe Firefly",
+    "url": "https://firefly.adobe.com",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Leonardo AI",
+    "url": "https://leonardo.ai",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Ideogram",
+    "url": "https://ideogram.ai",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Freepik AI",
+    "url": "https://freepik.com",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Remove.bg",
+    "url": "https://remove.bg",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Photoroom",
+    "url": "https://photoroom.com",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "Civitai",
+    "url": "https://civitai.com",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "SeaArt AI",
+    "url": "https://seaart.ai",
+    "category": "Gambar & Desain"
+  },
+  {
+    "name": "CapCut",
+    "url": "https://capcut.com",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "Runway",
+    "url": "https://runwayml.com",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "Kling AI",
+    "url": "https://klingai.com",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "HeyGen",
+    "url": "https://heygen.com",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "Synthesia",
+    "url": "https://synthesia.io",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "Pika",
+    "url": "https://pika.art",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "PixVerse",
+    "url": "https://pixverse.ai",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "VEED.io",
+    "url": "https://veed.io",
+    "category": "Video & Animasi"
+  },
+  {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "category": "Audio & Musik"
+  },
+  {
+    "name": "Suno",
+    "url": "https://suno.com",
+    "category": "Audio & Musik"
+  },
+  {
+    "name": "Udio",
+    "url": "https://udio.com",
+    "category": "Audio & Musik"
+  },
+  {
+    "name": "Adobe Podcast",
+    "url": "https://podcast.adobe.com",
+    "category": "Audio & Musik"
+  },
+  {
+    "name": "TurboScribe",
+    "url": "https://turboscribe.ai",
+    "category": "Audio & Musik"
+  },
+  {
+    "name": "Google NotebookLM",
+    "url": "https://notebooklm.google.com",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "Gamma",
+    "url": "https://gamma.app",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "Notion AI",
+    "url": "https://notion.so",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "QuillBot",
+    "url": "https://quillbot.com",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "Grammarly",
+    "url": "https://grammarly.com",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "DeepL",
+    "url": "https://deepl.com",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "Otter.ai",
+    "url": "https://otter.ai",
+    "category": "Produktivitas & Pendidikan"
+  },
+  {
+    "name": "Google AI Studio",
+    "url": "https://aistudio.google.com",
+    "category": "Coding & Otomasi"
+  },
+  {
+    "name": "GitHub Copilot",
+    "url": "https://github.com/copilot",
+    "category": "Coding & Otomasi"
+  },
+  {
+    "name": "Cursor",
+    "url": "https://cursor.com",
+    "category": "Coding & Otomasi"
+  },
+  {
+    "name": "Lovable",
+    "url": "https://lovable.dev",
+    "category": "Coding & Otomasi"
+  },
+  {
+    "name": "Bolt.new",
+    "url": "https://bolt.new",
+    "category": "Coding & Otomasi"
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co",
+    "category": "Coding & Otomasi"
+  },
+  {
+    "name": "n8n",
+    "url": "https://n8n.io",
+    "category": "Coding & Otomasi"
+  }
+]
