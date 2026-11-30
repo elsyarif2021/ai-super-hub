@@ -1,1 +1,28 @@
-{"name":"AI Super Hub Ultimate","short_name":"AI Hub","start_url":"/","display":"standalone","background_color":"#101225","theme_color":"#101225","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "id": "/",
+  "name": "AI Super Hub",
+  "short_name": "AI Hub",
+  "description": "Katalog dan pintasan ke 50 layanan AI populer.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0e1020",
+  "theme_color": "#101225",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
