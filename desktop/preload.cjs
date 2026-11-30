@@ -1,1 +1,0 @@
-const {contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('hub',{catalog:()=>ipcRenderer.invoke('catalog'),open:i=>ipcRenderer.invoke('open-ai',i),control:c=>ipcRenderer.invoke('control',c),status:fn=>ipcRenderer.on('status',(_,msg)=>fn(msg))});
